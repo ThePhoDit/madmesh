@@ -1,0 +1,37 @@
+---
+title: MadMesh
+description: Madrid MeshCore Activation Project
+template: splash # Remove or comment out this line to display the site sidebar on this page.
+hero:
+  tagline: Madrid MeshCore Activation Project
+  image:
+    file: /public/favicon.png
+  actions:
+    - text: Primeros Pasos
+      link: /guides/intro/
+      icon: right-arrow
+    - text: Canal de Telegram
+      link: https://t.me/MeshMadrid
+      icon: external
+      variant: minimal
+---
+
+import { CardGrid, Card } from "@astrojs/starlight/components";
+
+<CardGrid stagger>
+  <Card title="Descubre MeshCore" icon="seti:graphql">
+    Aprende cómo sacar todo el potencial a la red de Madrid.
+  </Card>
+
+  <Card title="Configura tus nodos" icon="setting">
+    Regiones, número de bytes, saltos, etc.
+  </Card>
+
+  <Card title="Crea tu propio nodo" icon="puzzle">
+    Aprende cómo crear tu propio nodo.
+  </Card>
+
+  <Card title="Conoce los recursos de la comunidad" icon="heart">
+    Herramientas creadas por gente como tú que hacen de MeshCore una herramienta de lo más funcional.
+  </Card>
+</CardGrid>
